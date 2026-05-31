@@ -1,0 +1,10 @@
+Если программа не запускается с рабочего стола (OneDrive):
+
+1. Скопируйте всю папку PdfOpen в:  C:\Projects\PdfOpen
+2. Откройте командную строку в этой папке
+3. Выполните:
+     npm install
+     node scripts\install-electron.js
+     npm run electron:dev
+
+Или дважды щёлкните start.bat — он попробует запустить из C:\Projects\PdfOpen автоматически.
